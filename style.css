@@ -1,0 +1,157 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #F8F7F4;
+    color: #444444;
+    font-family: "Work Sans", sans-serif;
+}
+
+.main-container {
+    width: 100%;
+    margin: 0 auto;
+}
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    padding: 0;
+    overflow: hidden;
+    background-color: #252525;
+    color: #ffffff;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.hero-text h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    margin: 8px 0;
+    color: #ffffff;
+}
+
+.small-heading {
+    color: #BF9456;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.feedback-container,
+.contact-container {
+    max-width: 480px;
+    width: 90%;
+    margin: 25px auto;
+    padding: 20px 24px;
+    background-color: #ffffff;
+    border: 1px solid #e5e0d8;
+    box-sizing: border-box;
+}
+
+.feedback-container h2,
+.contact-container h2 {
+    font-family: "Playfair Display", serif;
+    color: #252525;
+    text-align: center;
+    font-size: 24px;
+    margin: 0 0 8px;
+}
+
+.feedback-container p,
+.contact-container p {
+    text-align: center;
+    font-size: 14px;
+    margin: 5px 0 15px;
+}
+
+form label {
+    display: block;
+    margin: 10px 0 5px;
+    font-size: 14px;
+    color: #444444;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 9px 10px;
+    border: 1px solid #d8d3ca;
+    box-sizing: border-box;
+    font-family: "Work Sans", sans-serif;
+    font-size: 14px;
+    background-color: #ffffff;
+    outline: none;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #BF9456;
+}
+
+form textarea {
+    height: 85px;
+    resize: vertical;
+}
+
+form button {
+    margin-top: 14px;
+    padding: 10px 20px;
+    background-color: #BF9456;
+    color: #ffffff;
+    border: 1px solid #BF9456;
+    font-family: "Work Sans", sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #252525;
+    border-color: #252525;
+}
+
+.message {
+    color: #444444;
+    text-align: center;
+    font-size: 14px;
+}
+ 
+.footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #252525;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.footer p {
+    margin: 5px 0 0;
+}
+
+
+@media (max-width: 600px) {
+    .feedback-container,
+    .contact-container {
+        width: 92%;
+        padding: 16px;
+    }
+
+    .hero-text h1 {
+        font-size: 25px;
+    }
+}
