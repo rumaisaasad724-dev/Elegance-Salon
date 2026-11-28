@@ -3,6 +3,10 @@ include 'db.php';
 
 $message = "";
 
+if (isset($_GET['success'])) {
+    $message = "Your message has been submitted successfully!";
+}
+
 if (isset($_POST['submit'])) {
 
     $name = $_POST['name'];
@@ -21,8 +25,12 @@ if (isset($_POST['submit'])) {
         VALUES ('$name', '$email', '$phone', '$subject', '$user_message')";
 
         if (mysqli_query($conn, $query)) {
-            $message = "Your message has been submitted successfully!";
+
+            header("Location: contact.php?success=1");
+            exit();
+
         } else {
+
             $message = "Something went wrong!";
         }
     }
@@ -64,19 +72,19 @@ if (isset($_POST['submit'])) {
         <form method="POST">
 
             <label>Your Name</label>
-            <input type="text" name="name" placeholder="Enter your name">
+            <input type="text" name="name" placeholder="Enter your name" required>
 
             <label>Email Address</label>
-            <input type="email" name="email" placeholder="Enter your email">
+            <input type="email" name="email" placeholder="Enter your email" required>
 
             <label>Phone Number</label>
-            <input type="text" name="phone" placeholder="Enter your phone number">
+            <input type="text" name="phone" placeholder="Enter your phone number" required>
 
             <label>Subject</label>
-            <input type="text" name="subject" placeholder="Enter subject">
+            <input type="text" name="subject" placeholder="Enter subject" required>
 
             <label>Your Message</label>
-            <textarea name="message" placeholder="Write your message..."></textarea>
+            <textarea name="message" placeholder="Write your message..." required></textarea>
 
             <button type="submit" name="submit">
                 Send Message

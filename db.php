@@ -1,13 +1,7 @@
 <?php
+$conn = mysqli_connect("localhost", "root", "", "elegance_salon");
 
-$conn = mysqli_connect("localhost", "root", "", "salon_db");
-
-if ($conn) {
-    // Database Connected
-}
-
-else {
+if (!$conn) {
     echo "Database Connection Failed";
 }
-
 ?>
